@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+.env
+helpdesk_tickets.csv
