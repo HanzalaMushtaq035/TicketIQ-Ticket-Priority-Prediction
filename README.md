@@ -2,7 +2,9 @@
 
 **TicketIQ** is an educational Machine Learning system designed to analyze historical IT support helpdesk tickets and predict the priority of new incoming issues. 
 
-This project is **Project #3** in a university Machine Learning portfolio. It is designed to demonstrate advanced boosting techniques on tabular data, complementing previous portfolio projects:
+**Deployed On** : https://ticketiq-six.vercel.app/
+
+This project is **Project #3** in a Machine Learning portfolio. It is designed to demonstrate advanced boosting techniques on tabular data, complementing previous portfolio projects:
 *   **Project #1 (BurnoutGuard)**: Random Forest Classifier (Bagging / Tabular Classification)
 *   **Project #2 (JobShield)**: Logistic Regression + TF-IDF (NLP / Binary Classification)
 *   **Project #3 (TicketIQ)**: XGBoost Classifier (Gradient Boosting / Multiclass Tabular Classification)
@@ -28,6 +30,17 @@ This project is **Project #3** in a university Machine Learning portfolio. It is
     *   **Medium**: 250,158 (25.02%)
     *   **High**: 249,853 (24.99%)
     *   **Critical**: 249,570 (24.96%)
+This project uses the **IT Helpdesk Tickets Synthetic Dataset**
+available on Kaggle.
+
+Due to GitHub's 100 MB file-size limit, the dataset is not included
+directly in this repository.
+
+Download the dataset from Kaggle and place:
+
+helpdesk_tickets.csv
+
+in the project root before running the notebook.
     
     The classes are perfectly balanced (~25% each), which is common in synthetic or pre-balanced databases.
 
